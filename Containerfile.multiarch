@@ -10,7 +10,7 @@ LABEL org.opencontainers.image.documentation="https://github.com/thegeeklab/wait
 ADD wait-for /usr/local/bin/wait-for
 
 RUN apk --no-cache add netcat-openbsd && \
-    apk upgrade --no-cache libcrypto3
+    apk upgrade --no-cache libcrypto3 busybox
 
 USER root
 CMD []
